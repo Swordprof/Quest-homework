@@ -1,15 +1,31 @@
-const characterName = "Sword";
-let level = 1;
-let isOnline = true;
-let singlePlayer = true;
-const walkspeed = 5;
+//  The avatar
+const username = "Sword";
+let health = 100;
+let coins = 30;
 
-console.log("Name:", characterName);
-console.log("Online:", isOnline);
-console.log("Single Player:", singlePlayer);
-console.log("level:", level);
+const userstatus = health < 1 ? "Dead" : "Alive";
 
-level = level = 2;
-console.log("Leveled up Now level:", level);
+console.log(`${coins} ${coins === 1 ? "coin" : "coins"}`);
 
-// i did not understand what you meant by it break i but what i think it that for it just to show level up now level 2 you delete console.log("level:",level);  i have no other soulution
+// Action menu
+
+
+ let action = prompt(" Attack, Defend, Run");
+switch (Attack) {
+  case "Attack":
+    case "A":
+    console.log("swing your sword!");
+    break;
+  case "Defend":
+    case "D":
+    console.log("Parry the hit!");
+    break;
+  case "Run":
+      case "R":
+    console.log("Run away!");
+    break;
+  default:
+    console.log("You do nothing.");
+}
+
+ 
